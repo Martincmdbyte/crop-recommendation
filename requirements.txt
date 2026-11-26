@@ -1,0 +1,7 @@
+tensorflow==2.15.1
+numpy>=1.23.5,<2
+pandas>=1.5,<3
+scikit-learn>=1.2,<1.8
+matplotlib>=3.7,<3.11
+seaborn>=0.12,<0.14
+notebook>=7,<8

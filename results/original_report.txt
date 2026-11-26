@@ -1,0 +1,30 @@
+Original notebook run: 440 test rows; accuracy 0.9204545617103577
+
+              precision    recall  f1-score   support
+
+       apple       0.96      1.00      0.98        23
+      banana       1.00      1.00      1.00        21
+   blackgram       0.73      0.95      0.83        20
+    chickpea       1.00      1.00      1.00        26
+     coconut       0.96      1.00      0.98        27
+      coffee       0.94      1.00      0.97        17
+      cotton       0.94      1.00      0.97        17
+      grapes       1.00      0.93      0.96        14
+        jute       1.00      0.57      0.72        23
+ kidneybeans       1.00      1.00      1.00        20
+      lentil       0.59      0.91      0.71        11
+       maize       1.00      0.95      0.98        21
+       mango       0.86      1.00      0.93        19
+   mothbeans       0.95      0.79      0.86        24
+    mungbean       1.00      1.00      1.00        19
+   muskmelon       0.89      1.00      0.94        17
+      orange       1.00      1.00      1.00        14
+      papaya       0.96      1.00      0.98        23
+  pigeonpeas       0.83      0.43      0.57        23
+ pomegranate       1.00      0.96      0.98        23
+        rice       0.70      1.00      0.83        19
+  watermelon       1.00      0.89      0.94        19
+
+    accuracy                           0.92       440
+   macro avg       0.92      0.93      0.92       440
+weighted avg       0.93      0.92      0.92       440
