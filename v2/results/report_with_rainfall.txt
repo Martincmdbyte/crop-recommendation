@@ -1,0 +1,32 @@
+Model chosen by 5-fold cross-validation: Naive Bayes
+Inputs: N, P, K, temperature, humidity, ph, rainfall
+Same 440 test rows as the original notebook.
+
+              precision    recall  f1-score   support
+
+       apple      1.000     1.000     1.000        23
+      banana      1.000     1.000     1.000        21
+   blackgram      1.000     1.000     1.000        20
+    chickpea      1.000     1.000     1.000        26
+     coconut      1.000     1.000     1.000        27
+      coffee      1.000     1.000     1.000        17
+      cotton      1.000     1.000     1.000        17
+      grapes      1.000     1.000     1.000        14
+        jute      0.920     1.000     0.958        23
+ kidneybeans      1.000     1.000     1.000        20
+      lentil      1.000     1.000     1.000        11
+       maize      1.000     1.000     1.000        21
+       mango      1.000     1.000     1.000        19
+   mothbeans      1.000     1.000     1.000        24
+    mungbean      1.000     1.000     1.000        19
+   muskmelon      1.000     1.000     1.000        17
+      orange      1.000     1.000     1.000        14
+      papaya      1.000     1.000     1.000        23
+  pigeonpeas      1.000     1.000     1.000        23
+ pomegranate      1.000     1.000     1.000        23
+        rice      1.000     0.895     0.944        19
+  watermelon      1.000     1.000     1.000        19
+
+    accuracy                          0.995       440
+   macro avg      0.996     0.995     0.996       440
+weighted avg      0.996     0.995     0.995       440

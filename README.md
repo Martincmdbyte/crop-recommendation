@@ -25,3 +25,7 @@ The overall score hides a useful difference: the model recognized all 19 rice ex
 The notebook keeps the original 80/20 split (random state 42). Of the 1,760 rows left after the test split, 352 are used for validation. The network has three hidden layers with 128, 64, and 32 units, batch normalization and dropout, and trains for 100 epochs. The original run didn't fix the initial model weights; a retrained model can give different scores.
 
 The last cells write a Keras model, a float32 TensorFlow Lite model, a C header containing the model bytes, and the crop names in output order to `artifacts/`. Before writing the header, the notebook compares the Lite scores with the Keras scores for the example reading. Keep the labels with the model that generated them: output index 0 means the first crop in that list. The generated header is an input to an embedded project; the keypad, display and ESP32 firmware are not included here.
+
+## Version 2
+
+[v2/](v2/) adds a more careful evaluation next to this original work, which stays unchanged. It tests five model types with 5-fold cross-validation on the same 440 test rows. With the same six inputs, a random forest matched the dataset label on 430 of 440 rows (97.7%), compared with 405 (92.05%) for the original network. It also measures how much a rainfall reading would add, and exports a Naive Bayes model for the ESP32 as a small C header. Version 2 was written with help from an AI assistant. See the [version 2 README](v2/README.md) for the results, the reason for each change, and its limits.
