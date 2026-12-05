@@ -8,7 +8,7 @@ This repository holds the Python side of the project: the notebook I ran for my 
 
 I ran the notebook in Google Colab, so it reads the data from `/content/Project_data.csv`.
 
-1. Open [thesis_2024_original.ipynb](Project_.ipynb) in Google Colab.
+1. Open [Project_.ipynb](Project_.ipynb) in Google Colab.
 2. Upload [data/Project_data.csv](data/Project_data.csv) to the session through the Files panel.
 3. Run the first cell to train and evaluate the model, then the cell that saves it as `crop_recommendation_model.h5`. The cells near the end convert the saved model and write the C header.
 
